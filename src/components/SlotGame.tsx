@@ -201,7 +201,7 @@ const SlotReel = ({
                className="w-full rounded-xl mb-6 shadow-glow"
              />
              <a 
-              href="https://igamingpt2zip.vercel.app/"
+              href="https://1-one-sepia-47.vercel.app/up1-2/index.html"
                className="btn-resgate inline-block w-full"
              >
                🎉 RESGATAR PRÊMIO
